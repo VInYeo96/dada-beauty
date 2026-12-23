@@ -1,0 +1,266 @@
+body {
+  --ink: #831436;
+  --paper: #fffcfa;
+  --fill: #a40f43;
+  --btn: 60px;
+  --radius: 18px;
+  --foot: #620e2b;
+  --pad: clamp(22px, 5vw, 120px);
+  --muted: #85495c;
+}
+.strip {
+  background: #871638;
+  color: #fff0f3;
+  font-size: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 2px;
+  letter-spacing: 0.02em;
+}
+.strip svg {
+  width: 13px;
+  margin: 0 10px;
+}
+.bar {
+  position: relative;
+  height: 88px;
+}
+.rightnav {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+.rightnav .actions {
+  margin-left: 1vw;
+}
+.logo {
+  display: block;
+  font: 570 49px/0.79 var(--title);
+  letter-spacing: -0.078em;
+  padding: 0 7px 0 0;
+}
+header .logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.logo svg {
+  width: 17px;
+  position: absolute;
+  top: -3px;
+  right: -9px;
+}
+.logo small {
+  font: 700 10px/1 var(--body);
+  letter-spacing: 0.44em;
+  text-align: center;
+  margin: 9px -8px 0 0;
+}
+.hero {
+  background: #ffe3eb;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  min-height: clamp(490px, 40vw, 800px);
+}
+.copy {
+  align-self: center;
+  padding: 66px 6vw 66px max(8vw, (100vw - 1500px)/2);
+}
+.eyebrow svg {
+  width: 19px;
+}
+h1 {
+  font-weight: 420;
+  letter-spacing: -0.065em;
+  font-size: clamp(68px, 6.8vw, 132px);
+  line-height: 1.01;
+}
+h1 em {
+  font-weight: 420;
+  color: #c12a5d;
+}
+.copy p {
+  max-width: 22em;
+  color: #713044;
+}
+.feature {
+  font-weight: 650;
+  font-size: 14px;
+  left: auto;
+  right: 6%;
+  bottom: 7%;
+}
+.seal {
+  position: absolute;
+  width: clamp(92px, 8.3vw, 160px);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(13deg);
+  color: #fff2bc;
+  z-index: 3;
+}
+.seal text {
+  font: 700 12px var(--body);
+  letter-spacing: 0.14em;
+  fill: var(--ink);
+}
+.seal .spark {
+  fill: var(--ink);
+}
+h2 {
+  font-weight: 440;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  letter-spacing: -0.055em;
+}
+h2 svg {
+  width: 0.58em;
+  color: #ee6e99;
+}
+.filters button {
+  padding-inline: 23px;
+}
+.product strong {
+  letter-spacing: -0.025em;
+}
+.price {
+  color: var(--fill);
+}
+.meta {
+  font-size: 14px;
+}
+@media (max-width: 1150px) {
+  nav {
+    gap: 18px;
+  }
+  .rightnav {
+    gap: 16px;
+  }
+  .rightnav .actions {
+    margin-left: 0;
+  }
+  .copy {
+    padding-left: 5vw;
+  }
+  .hero {
+    min-height: 460px;
+  }
+  h1 {
+    font-size: 6.9vw;
+  }
+}
+@media (max-width: 900px) {
+  .bar {
+    height: 74px;
+  }
+  .hero {
+    min-height: 410px;
+  }
+  .copy {
+    padding-block: 40px;
+  }
+  .seal {
+    width: 74px;
+    top: 28%;
+  }
+  .copy p {
+    font-size: 15px;
+  }
+  .logo {
+    font-size: 41px;
+  }
+  .strip {
+    font-size: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .strip {
+    font-size: 11px;
+    gap: 2px;
+  }
+  .strip svg {
+    margin: 0 4px;
+    width: 10px;
+  }
+  .bar {
+    height: 68px;
+  }
+  header .logo {
+    position: relative;
+    transform: none;
+    top: auto;
+    left: auto;
+    font-size: 37px;
+  }
+  .logo small {
+    font-size: 8px;
+    margin-top: 6px;
+  }
+  .logo svg {
+    width: 13px;
+    right: -5px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .copy {
+    text-align: center;
+    padding: 34px var(--pad) 32px;
+  }
+  .hero .eyebrow {
+    margin-bottom: 12px;
+  }
+  .eyebrow svg {
+    width: 14px;
+  }
+  h1 {
+    font-size: clamp(48px, 12vw, 67px);
+  }
+
+  .copy p {
+    margin: 14px auto 20px;
+    max-width: 21em;
+  }
+  .art {
+    aspect-ratio: 1.42;
+  }
+  .cover {
+    object-position: center 52%;
+  }
+  .feature {
+    padding: 8px 14px;
+    font-size: 12px;
+    bottom: 6%;
+  }
+  .seal {
+    left: auto;
+    top: auto;
+    bottom: calc(70.42vw - 36px);
+    right: 4vw;
+    transform: rotate(13deg);
+    width: 68px;
+  }
+  .filters button {
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 430px) {
+  h1 br {
+    display: block;
+  }
+  .filters button {
+    padding-inline: 13px;
+  }
+}
+@media (max-width: 680px) {
+  .hero .eyebrow {
+    display: flex;
+  }
+  .copy {
+    padding-inline: 4vw;
+  }
+}
